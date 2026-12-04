@@ -1629,6 +1629,21 @@
     {
       "committee": "coal",
       "committee_name": "Coal, Mines and Steel",
+      "report_number": 30,
+      "title": "Thirtieth Report on 'Role of Coal and Lignite Companies towards Aatmanirbhar Bharat' pertaining to Ministry of Coal",
+      "presented_in_ls": "03-Dec-2026",
+      "laid_in_rs": "03-Dec-2026",
+      "presented_to_speaker": null,
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Coal, Mines and Steel/18_Coal_Mines_and_Steel_30.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Coal, Mines and Steel/18_Coal_Mines_and_Steel_30(hindi).pdf?source=app",
+      "lok_sabha": 18,
+      "house": "L"
+    },
+    {
+      "committee": "coal",
+      "committee_name": "Coal, Mines and Steel",
       "report_number": 29,
       "title": "Twenty-ninth report on ''KABIL: India''s quest for Global Critical Minerals'' pertaining to the Ministry of Mines",
       "presented_in_ls": "12-Aug-2026",
@@ -2063,6 +2078,21 @@
     }
   ],
   "energy": [
+    {
+      "committee": "energy",
+      "committee_name": "Energy",
+      "report_number": 14,
+      "title": "Report on Action Taken by the Government on Observations/Recommendations contained in the Eleventh Report \"Demands for Grants (2026-27) of the Ministry of Power\".",
+      "presented_in_ls": "03-Dec-2026",
+      "laid_in_rs": "03-Dec-2026",
+      "presented_to_speaker": null,
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Energy/18_Energy_14.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Energy/18_Energy_14(hindi).pdf?source=app",
+      "lok_sabha": 18,
+      "house": "L"
+    },
     {
       "committee": "energy",
       "committee_name": "Energy",
@@ -5583,8 +5613,8 @@
       "committee_name": "Housing and Urban Affairs",
       "report_number": 13,
       "title": "Thirteenth Report of the Standing Committee on Housing and Urban Affairs (2025-26) on the subject, ‘Census Criteria for Defining Urban Areas’.",
-      "presented_in_ls": null,
-      "laid_in_rs": null,
+      "presented_in_ls": "03-Dec-2026",
+      "laid_in_rs": "02-Dec-2026",
       "presented_to_speaker": "25-Sep-2026",
       "date_of_presentation": null,
       "date_of_adoption": null,
@@ -5972,6 +6002,51 @@
     }
   ],
   "education": [
+    {
+      "committee": "education",
+      "committee_name": "Education, Women, Children, Youth and Sports",
+      "report_number": 385,
+      "title": "385th Report on Action Taken by the Government on the Recommendations/Observations contained in the Three Hundred And Sixty Ninth Report on Review of functioning and performance of Sports Authority of India (SAI) and Khelo India",
+      "presented_in_ls": null,
+      "laid_in_rs": null,
+      "presented_to_speaker": null,
+      "date_of_presentation": "02/12/2026",
+      "date_of_adoption": "25/11/2026",
+      "pdf_url": "https://bucketapi.rajyasabha.digital/public-bucket/uploads/committee/2026_12_03_committee_3399_4474_6b1163bdf0d82.pdf",
+      "pdf_url_hindi": "https://bucketapi.rajyasabha.digital/public-bucket/uploads/committee/2026_12_03_committee_3399_4474_6b1163be40136.pdf",
+      "lok_sabha": 18,
+      "house": "R"
+    },
+    {
+      "committee": "education",
+      "committee_name": "Education, Women, Children, Youth and Sports",
+      "report_number": 384,
+      "title": "384th REPORT on Action Taken by the Government on the Recommendations/Observations contained in the Three Hundred And Seventy Eighth Report on Demands for Grants 2026-27 of the Ministry of Youth Affairs and Sports",
+      "presented_in_ls": null,
+      "laid_in_rs": null,
+      "presented_to_speaker": null,
+      "date_of_presentation": "02/12/2026",
+      "date_of_adoption": "25/11/2026",
+      "pdf_url": "https://bucketapi.rajyasabha.digital/public-bucket/uploads/committee/2026_12_03_committee_3396_4474_6b1163062de39.pdf",
+      "pdf_url_hindi": "https://bucketapi.rajyasabha.digital/public-bucket/uploads/committee/2026_12_03_committee_3396_4474_6b1163066ec5e.pdf",
+      "lok_sabha": 18,
+      "house": "R"
+    },
+    {
+      "committee": "education",
+      "committee_name": "Education, Women, Children, Youth and Sports",
+      "report_number": 383,
+      "title": "383rd Report on Action Taken by the Government on the Recommendations/Observations contained in the Three Hundred and Seventy Second Report on Review of Schemes for Education Loan and Financial Accessibility in Higher Education of the Department of Higher Education, Ministry of Education",
+      "presented_in_ls": null,
+      "laid_in_rs": null,
+      "presented_to_speaker": null,
+      "date_of_presentation": "02/12/2026",
+      "date_of_adoption": "25/11/2026",
+      "pdf_url": "https://bucketapi.rajyasabha.digital/public-bucket/uploads/committee/2026_12_03_committee_3393_4474_6b1162298cd7e.pdf",
+      "pdf_url_hindi": "https://bucketapi.rajyasabha.digital/public-bucket/uploads/committee/2026_12_03_committee_3393_4474_6b11622a05025.pdf",
+      "lok_sabha": 18,
+      "house": "R"
+    },
     {
       "committee": "education",
       "committee_name": "Education, Women, Children, Youth and Sports",
